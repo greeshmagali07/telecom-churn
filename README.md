@@ -93,7 +93,6 @@ The selected model is evaluated using:
 ## Sample Prediction
 
 The prediction program accepts customer information such as:
-
 - Gender
 - Senior Citizen
 - Tenure
